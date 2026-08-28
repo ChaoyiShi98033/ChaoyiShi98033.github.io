@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Family Investment Bot</title>
+  <style>
+    body { max-width:800px; margin:0 auto; padding:56px 24px; font:16px/1.7 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; color:#17324d; }
+    h1 { font-size:2.5rem; line-height:1.1; } h2 { margin-top:2.2rem; } a { color:#1769aa; } .muted { color:#5e7183; }
+  </style>
+</head>
+<body>
+  <p><a href="index.html">← Family Investment Bot</a></p>
+  <h1>Privacy Policy</h1>
+  <p class="muted">Effective and last updated: August 28, 2026</p>
+
+  <h2>Purpose and operator</h2>
+  <p>Family Investment Bot is a private, single-user household reporting application operated by Chaoyi Shi. It generates investment-monitoring reports for the operator's own use.</p>
+
+  <h2>Google user data accessed</h2>
+  <p>The application requests only the Google OAuth scope <code>https://www.googleapis.com/auth/gmail.send</code>, plus basic identity scopes used to confirm the authorized email address. This permits the application to send email from the operator's Gmail account. The application does not request permission to read, search, download, modify or delete Gmail messages.</p>
+
+  <h2>How Google user data is used</h2>
+  <p>The authorized Gmail address is used as both sender and recipient of scheduled reports. The OAuth refresh token is used only to obtain short-lived access tokens for Gmail API message delivery. Google user data is not used for advertising, profiling, credit decisions, or training general-purpose AI models.</p>
+
+  <h2>Storage and security</h2>
+  <p>OAuth credentials are stored only in a local ignored environment file and encrypted GitHub Actions Secrets. They are not committed to source control or included in reports. Generated delivery metadata contains only a report date, delivery lane and Gmail message identifier.</p>
+
+  <h2>Sharing</h2>
+  <p>Google user data is not sold, rented or shared with third parties. GitHub Actions processes the stored secret solely to run the operator's private automation and call Google's Gmail API.</p>
+
+  <h2>Retention and deletion</h2>
+  <p>The refresh token is retained until it is rotated, revoked or no longer needed. The operator may revoke access at any time in Google Account settings. After revocation, the stored token can no longer be used and is removed from the local environment and GitHub Actions Secrets.</p>
+
+  <h2>Limited use</h2>
+  <p>The application's use and transfer of information received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy may be sent to <a href="mailto:cs.chaoyi@gmail.com">cs.chaoyi@gmail.com</a>.</p>
+</body>
+</html>
